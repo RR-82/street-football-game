@@ -1,5 +1,5 @@
+assets/index-2FCy4L5W.js
 assets/index-BQrKvoRD.css
-assets/index-D5JgSnlS.js
 assets/inter-cyrillic-wght-normal-CMZtQduZ.woff2
 assets/inter-latin-wght-normal-C2S99t-D.woff2
-assets/scenes-DhE7M3HW.js
+assets/scenes-Be0tjF3D.js

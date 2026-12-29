@@ -290,6 +290,11 @@ Inter — SIL Open Font License, переменный файл 5.2.5 (кирил
 | `drip6.mp3` | капля с крыши | Drops falling under the roof in an old house on the top of the mountain — felix.blume | https://freesound.org/people/felix.blume/sounds/260638/ |
 | `car1.mp3` | проехала машина за домами | traffic — jjjeahh | https://freesound.org/people/jjjeahh/sounds/319184/ |
 | `car2.mp3` | то же | riverside traffic ambient noise — 13GPanska_Kubinova_Karolina | https://freesound.org/people/13GPanska_Kubinova_Karolina/sounds/378258/ |
+| `cardoor1.mp3` | открыли дверь машины | Car door opening and closing — wafflehamster2000 | https://freesound.org/people/wafflehamster2000/sounds/714215/ |
+| `cardoor2.mp3` | открыли дверь машины | Car Volvo-XC40 ext door open close — DangerLaef | https://freesound.org/people/DangerLaef/sounds/827291/ |
+| `carshut1.mp3` | захлопнули дверь машины | Car door opening and closing — wafflehamster2000 | https://freesound.org/people/wafflehamster2000/sounds/714215/ |
+| `carshut2.mp3` | захлопнули дверь машины | Car Volvo-XC40 ext door open close — DangerLaef | https://freesound.org/people/DangerLaef/sounds/827291/ |
+| `carstop1.mp3` | заглушили мотор | car, engine, start and stop, Chevrolet Lacetti 1.4 — AlexanderChe | https://freesound.org/people/AlexanderChe/sounds/362944/ |
 | `dog1.mp3` | лай собаки вдалеке | Dog barking — felix.blume | https://freesound.org/people/felix.blume/sounds/832435/ |
 | `dog2.mp3` | лай собаки вдалеке | Dog barking — felix.blume | https://freesound.org/people/felix.blume/sounds/832435/ |
 | `dog3.mp3` | лай собаки вдалеке | Dog barking — felix.blume | https://freesound.org/people/felix.blume/sounds/832435/ |
@@ -309,3 +314,4 @@ Inter — SIL Open Font License, переменный файл 5.2.5 (кирил
 - `public/models/humans/hair.webp` — карта прядей волос, нарисована своим скриптом (`tools/humans/scripts/hair.py`).
 - `public/audio/music/menu.mp3` — музыка главного меню «Courtyard Kick»: трек владельца игры, сделан в Suno; нарезка в круг — `tools/audio/music.py`.
 - `public/audio/music/moscow.mp3` — музыка матча в московских дворах «Московский двор»: трек владельца игры, сделан в Suno; сложен в круг и приглушён — `tools/audio/music.py`.
+- `public/audio/music/car.mp3` — песня из машины во дворе Москвы: песня владельца игры (прислана им); отрывок до конца фразы — `tools/audio/music.py`.
