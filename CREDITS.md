@@ -308,3 +308,4 @@ Inter — SIL Open Font License, переменный файл 5.2.5 (кирил
 - `public/poster.webp` — картинка на время загрузки: кадр самой игры (`scripts/shoot-poster.cjs`), чужих материалов в ней нет.
 - `public/models/humans/hair.webp` — карта прядей волос, нарисована своим скриптом (`tools/humans/scripts/hair.py`).
 - `public/audio/music/menu.mp3` — музыка главного меню «Courtyard Kick»: трек владельца игры, сделан в Suno; нарезка в круг — `tools/audio/music.py`.
+- `public/audio/music/moscow.mp3` — музыка матча в московских дворах «Московский двор»: трек владельца игры, сделан в Suno; сложен в круг и приглушён — `tools/audio/music.py`.
