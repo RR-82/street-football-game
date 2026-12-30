@@ -320,4 +320,6 @@ Inter — SIL Open Font License, переменный файл 5.2.5 (кирил
 - `public/models/humans/hair.webp` — карта прядей волос, нарисована своим скриптом (`tools/humans/scripts/hair.py`).
 - `public/audio/music/menu.mp3` — музыка главного меню «Courtyard Kick»: трек владельца игры, сделан в Suno; нарезка в круг — `tools/audio/music.py`.
 - `public/audio/music/moscow.mp3` — музыка матча в московских дворах «Московский двор»: трек владельца игры, сделан в Suno; сложен в круг и приглушён — `tools/audio/music.py`.
-- `public/audio/music/car.mp3` — песня из машины во дворе Москвы: песня владельца игры (прислана им); отрывок до конца фразы — `tools/audio/music.py`.
+- `public/audio/music/car.mp3`, `car2.mp3`, `car3.mp3` — песни из машины во дворе Москвы: присланы владельцем игры; отрывки собраны `tools/audio/music.py`.
+- `public/audio/music/motor.mp3` — мотор этой машины: запись владельца игры, подготовлена `tools/audio/motor.py` (сам ролик в репозиторий не кладём).
+- `public/models/world/limo.glb` — кузов этой машины: построен своим скриптом `tools/world/limo.py`, чужих моделей и товарных знаков в нём нет.
