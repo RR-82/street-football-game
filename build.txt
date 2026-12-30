@@ -1,13 +1,13 @@
 assets/body-CXwHkhTI.js
 assets/index-3L3Pnl8o.css
-assets/index-DWDaod5n.js
+assets/index-fJw8GHfP.js
 assets/inter-cyrillic-wght-normal-CMZtQduZ.woff2
 assets/inter-latin-wght-normal-C2S99t-D.woff2
 assets/meshopt_decoder.module-DXTYc6wn.js
 assets/mocap-B3svuCuU.js
 assets/run-BfO-lHq1.js
 assets/runner-B_aIIQfF.js
-assets/scene-CjlDc206.js
+assets/scene-DhoQasTj.js
 assets/scene-Z4zvUIoe.css
-assets/scenes-Caw0BaVl.js
+assets/scenes-CPCBMnhe.js
 assets/volumes-BgNJL8cX.js
