@@ -1,12 +1,12 @@
-assets/index-CjqHSIr7.js
+assets/index-DA20Truw.js
 assets/index-D_kJHMOw.css
 assets/inter-cyrillic-wght-normal-CMZtQduZ.woff2
 assets/inter-latin-wght-normal-C2S99t-D.woff2
 assets/mocap-DrSLlHoM.js
-assets/run-jBGgiqSr.js
-assets/runner-DyxyYyyP.js
-assets/scene-CRhdPaxY.js
+assets/run-Cs6N5eFK.js
+assets/runner-BX_Qv9_z.js
+assets/scene-2iaNcPEb.js
 assets/scene-Z4zvUIoe.css
-assets/scenes-BsVRaML8.js
+assets/scenes-CtflcU2E.js
 assets/skeleton-YQRQ6IPf.js
 assets/volumes-DU737U29.js
