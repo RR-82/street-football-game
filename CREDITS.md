@@ -25,7 +25,7 @@ cmu-mocap). Взяты записи: ходьба 07_01, трусца 35_17, б�
 «Free mocap pack 05: Soccer» Андерсона Рора (Anderson Rohr, https://andersonrohr.gumroad.com/l/mocap_pack5), цена $0.
 Автор разрешает использовать их в играх, в том числе коммерческих, но не раздавать набор отдельно: в репозитории лежат
 только нужные куски внутри `public/anim/*.json`, сами файлы набора — нет. Перенос на наш скелет — `scripts/motion/fbx.ts`,
-вырезка — `scripts/motion/soccer.ts`.
+вырезка — `scripts/motion/soccer.ts`; целые куски ударов, паса и ведения для живых движений — `scripts/motion/living.ts`.
 
 Радость и огорчение — `public/anim/joy.json`: 25 движений заданы вручную в `scripts/joy.ts` (углы суставов по ключевым
 мгновениям) поверх поз из того же `cmu.json`. Чужих записей в них нет.
