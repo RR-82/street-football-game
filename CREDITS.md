@@ -38,6 +38,8 @@ cmu-mocap). Взяты записи: ходьба 07_01, трусца 35_17, б�
 
 Радость и огорчение — `public/anim/joy.json`: 25 движений заданы вручную в `scripts/joy.ts` (углы суставов по ключевым
 мгновениям) поверх поз из того же `cmu.json`. Чужих записей в них нет.
+Скандал во дворе (закрывают лицо, стоят понурившись, извиняются, грозят пальцем, козыряют) — так же вручную, `scripts/motion/scandal.ts`,
+последним: он дописывает пять клипов в готовый файл. Платок, кепка и причёска жильцов и осколки стекла собраны в коде.
 
 ## Модели людей
 
@@ -345,6 +347,17 @@ Inter — SIL Open Font License, переменный файл 5.2.5 (кирил
 | `grumble1.mp3` | житель ворчит без слов | Man Grumbling.wav — KALeigh0218 | https://freesound.org/people/KALeigh0218/sounds/655877/ |
 | `grumble2.mp3` | то же | Comical Grunts And Mumbles.wav — kayasavas87 | https://freesound.org/people/kayasavas87/sounds/70758/ |
 | `grumble3.mp3` | то же | Human_Male_Mumble_Short_1.wav — SilentStrikeZ<br>Comical Grunts And Mumbles.wav — kayasavas87 | https://freesound.org/people/SilentStrikeZ/sounds/389644/<br>https://freesound.org/people/kayasavas87/sounds/70758/ |
+| `chirp1.mp3` | машина закрыта с брелока: писк | Car Horn Honk.wav — DeVern | https://freesound.org/people/DeVern/sounds/349922/ |
+| `scoldm1.mp3` | мужчина ругается из окна, без слов | Angry frustrated and disappointed - Male - Various Sounds.wav — khenshom<br>Man Grumbling.wav — KALeigh0218 | https://freesound.org/people/khenshom/sounds/527737/<br>https://freesound.org/people/KALeigh0218/sounds/655877/ |
+| `scoldm2.mp3` | то же | Man Grumbling.wav — KALeigh0218<br>Angry frustrated and disappointed - Male - Various Sounds.wav — khenshom<br>Male Disgusted — kanyonwyvern | https://freesound.org/people/KALeigh0218/sounds/655877/<br>https://freesound.org/people/khenshom/sounds/527737/<br>https://freesound.org/people/kanyonwyvern/sounds/740303/ |
+| `scoldm3.mp3` | то же | Man Grumbling.wav — KALeigh0218<br>Angry frustrated and disappointed - Male - Various Sounds.wav — khenshom | https://freesound.org/people/KALeigh0218/sounds/655877/<br>https://freesound.org/people/khenshom/sounds/527737/ |
+| `scoldw1.mp3` | женщина ругается из окна, без слов | Female Gibberish — cloyen | https://freesound.org/people/cloyen/sounds/800349/ |
+| `scoldw2.mp3` | то же | Female Gibberish — cloyen | https://freesound.org/people/cloyen/sounds/800349/ |
+| `scoldw3.mp3` | то же | Female Gibberish — cloyen | https://freesound.org/people/cloyen/sounds/800349/ |
+| `gaspm1.mp3` | мужчина вскрикнул | Yell EEEH — joseppujol | https://freesound.org/people/joseppujol/sounds/221546/ |
+| `gaspw1.mp3` | женщина вскрикнула | surprised 'oh!'.wav — Reitanna | https://freesound.org/people/Reitanna/sounds/242677/ |
+| `wail1.mp3` | полицейская машина подъезжает | Whelen Wail.wav — Jefflix | https://freesound.org/people/Jefflix/sounds/157867/ |
+| `whoop1.mp3` | сирена коротко вякнула у площадки | Whelen Yelp.wav — Jefflix | https://freesound.org/people/Jefflix/sounds/157866/ |
 | `flap1.mp3` | голуби взлетели | Pigeon — winsx87 | https://freesound.org/people/winsx87/sounds/152024/ |
 | `flap2.mp3` | голубь взлетел | Beating wings of a pigeon — gerardcatala | https://freesound.org/people/gerardcatala/sounds/153277/ |
 | `bikebell1.mp3` | звонок велосипеда: дзинь-дзинь | Bicycle Bell #3 — Joseph Sardin (BigSoundBank) | https://bigsoundbank.com/sound-s0974.html |
