@@ -52,6 +52,18 @@ MakeHuman `male_casualsuit06` (CC0), рукав, ворот, перчатки, �
 > Character models built from MakeHuman assets (CC0) — base mesh, skins and garment patterns by
 > the MakeHuman team and community; CMU skin weights from MPFB2.
 
+## Жители улицы (прохожие, собака, велосипед, голуби)
+
+Прохожие — упрощённые сетки тех же зрителей MakeHuman (выше), движения — из `cmu.json` и `joy.json`; пальто, сумка курьера,
+велосипед и голуби собраны в коде (`src/world/life/folk/bodies.ts`), надписей и марок нет.
+
+Собака — «Fox» из glTF Sample Assets (github.com/KhronosGroup/glTF-Sample-Assets, Models/Fox), переделана в лайку скриптом
+`scripts/dog.ts` → `public/models/world/dog.bin`. Лицензии и строка, которую обязательно показывать (стоит в «Об игре»):
+
+> Fox: mesh by PixelMannen (CC0 1.0); rigging and animation by tomkranis (CC BY 4.0); glTF conversion by
+> @AsoboStudio and @scurest (CC BY 4.0). Modified: proportions, coat colour, tail and gait.
+> https://creativecommons.org/licenses/by/4.0/
+
 ## Панорама зимнего дня
 
 Poly Haven (polyhaven.com), лицензия CC0: snowy_park_01. Скачивает и готовит `scripts/fetch-assets.py`
@@ -330,6 +342,10 @@ Inter — SIL Open Font License, переменный файл 5.2.5 (кирил
 | `grumble1.mp3` | житель ворчит без слов | Man Grumbling.wav — KALeigh0218 | https://freesound.org/people/KALeigh0218/sounds/655877/ |
 | `grumble2.mp3` | то же | Comical Grunts And Mumbles.wav — kayasavas87 | https://freesound.org/people/kayasavas87/sounds/70758/ |
 | `grumble3.mp3` | то же | Human_Male_Mumble_Short_1.wav — SilentStrikeZ<br>Comical Grunts And Mumbles.wav — kayasavas87 | https://freesound.org/people/SilentStrikeZ/sounds/389644/<br>https://freesound.org/people/kayasavas87/sounds/70758/ |
+| `flap1.mp3` | голуби взлетели | Pigeon — winsx87 | https://freesound.org/people/winsx87/sounds/152024/ |
+| `flap2.mp3` | голубь взлетел | Beating wings of a pigeon — gerardcatala | https://freesound.org/people/gerardcatala/sounds/153277/ |
+| `bikebell1.mp3` | звонок велосипеда: дзинь-дзинь | Bicycle Bell #3 — Joseph Sardin (BigSoundBank) | https://bigsoundbank.com/sound-s0974.html |
+| `bikebell2.mp3` | звонок велосипеда | Rotating Bicycle Bell — AntumDeluge | https://freesound.org/people/AntumDeluge/sounds/188032/ |
 | `yard1.mp3` | отклик внутреннего двора (импульс для реверберации) | IR balloon under-mic - Art exhibit courtyard chimney - (NT5o) — Sadiquecat | https://freesound.org/people/Sadiquecat/sounds/862006/ |
 <!-- sfx:end -->
 
