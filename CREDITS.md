@@ -137,7 +137,10 @@ Inter — SIL Open Font License, переменный файл 5.2.5 (кирил
 Как проверена лицензия. Сайт freesound.org из среды сборки закрыт, поэтому сами страницы не открывались;
 уровень проверки у записей разный:
 
-- **27 записей** — «Creative Commons 0» видна в тексте страницы записи через поисковый индекс freesound.org;
+- **29 записей** — «Creative Commons 0» видна в тексте страницы записи через поисковый индекс freesound.org (с этапа 7 —
+  и удары по мячу [555042](https://freesound.org/people/bittermelonheart/sounds/555042/), [261267](https://freesound.org/people/musita182/sounds/261267/));
+- **1 запись этапа 7** — удары по мячу [521825](https://freesound.org/people/purchasing102/sounds/521825/): CC0 указана в пофайловых списках трёх
+  независимых репозиториев (futsal-kampung, buildr-gaa-hero, football-touchlines), поиском не подтверждена — **перед релизом открыть и проверить**;
 - **10 записей** — CC0 указана в пофайловом списке зеркала, а на странице автора или соседних его записей тоже
   CC0: [346693](https://freesound.org/people/Adam_N/sounds/346693/), [346695](https://freesound.org/people/Adam_N/sounds/346695/), [558477](https://freesound.org/people/Nox_Sound/sounds/558477/), [164499](https://freesound.org/people/martinimeniscus/sounds/164499/), [554907](https://freesound.org/people/Nox_Sound/sounds/554907/), [818146](https://freesound.org/people/Sadiquecat/sounds/818146/), [345431](https://freesound.org/people/Artmasterrich/sounds/345431/), [324890](https://freesound.org/people/Adam_N/sounds/324890/), [832435](https://freesound.org/people/felix.blume/sounds/832435/), [862006](https://freesound.org/people/Sadiquecat/sounds/862006/);
 - **20 записей** — CC0 указана только в пофайловом списке зеркала (в том числе в данных FSD50K и Space Station 14).
@@ -147,7 +150,7 @@ Inter — SIL Open Font License, переменный файл 5.2.5 (кирил
 - снег (OpenGameArt, qubodup и Corsica_S): «41 snow shoe steps» — CC0 видна на странице через поиск; сухой и влажный снег —
   «Public Domain Dedication or CC0» в файле info.txt рядом с записями; вороны IgnasD — в списке зеркала zuujis-cc0,
   **страницу [Crows singing](https://opengameart.org/content/crows-singing) перед релизом проверить**;
-- свистки и хлопки VCSL — файл LICENSE репозитория (CC0); ткань Kenney и возгласы TinyWorlds (OpenGameArt) — CC0.
+- свистки VCSL — файл LICENSE репозитория (CC0); ткань Kenney и возгласы TinyWorlds (OpenGameArt) — CC0.
 
 Записи с CC BY, CC BY-NC, просьбой указывать автора и без ясной лицензии не берутся. Убраны при проверке:
 816877 (отклик двора: у автора CC BY-NC), 422753, 345083, 859347, 585037 (у авторов смешанные лицензии, страницы не
@@ -162,7 +165,7 @@ Inter — SIL Open Font License, переменный файл 5.2.5 (кирил
 3. **Мяч в бетонный борт** — сейчас мяч в стену + удар по камню. Нужен борт дворовой коробки.
 4. **Кроссовки по мокрому асфальту бегом** — сейчас шаг по сухому асфальту + короткий влажный «чпок». Нужны 20–30 шагов бегом, микрофон у земли.
 5. **Подкат по мокрому асфальту** — сейчас скольжение подошв в зале + ткань + вода. Нужны 5–6 подкатов.
-6. **Мяч в перчатки вратаря** — сейчас бейсбольная перчатка + мяч. Нужна ловля футбольного мяча.
+6. **Мяч в перчатки вратаря** — сейчас удар по футбольному мячу + кожа бейсбольной перчатки. Нужна ловля футбольного мяча.
 7. **Оклики игроков** — сейчас пять «эй» четырёх разных людей и три возгласа. Место для записей готово: сценарий —
    приложение А к `UPDATE-3-DESIGN.md`, режет `tools/audio/voices.py`; файлов нет — фразы просто молчат.
 8. **Зрители 5–15 человек во дворе** — сейчас небольшие компании в помещении. Нужны «о-о», радость, хлопки на улице.
@@ -171,28 +174,38 @@ Inter — SIL Open Font License, переменный файл 5.2.5 (кирил
 <!-- sfx:start -->
 | Файл | Что это | Записи (название — автор) | Страница |
 |---|---|---|---|
-| `shot1.mp3` | удар: низ мяча + резкий треск + взмах ноги | Soccer kicks.wav — padpad<br>VCSL, Claps — Versilian Studios<br>RPG Audio (cloth2.ogg) — Kenney | https://freesound.org/people/padpad/sounds/515908/<br>https://github.com/sgossner/VCSL<br>https://kenney.nl/assets/rpg-audio |
-| `shot2.mp3` | удар: низ мяча + резкий треск + взмах ноги | Soccer kicks.wav — padpad<br>VCSL, Claps — Versilian Studios<br>RPG Audio (cloth2.ogg) — Kenney | https://freesound.org/people/padpad/sounds/515908/<br>https://github.com/sgossner/VCSL<br>https://kenney.nl/assets/rpg-audio |
-| `shot3.mp3` | удар: низ мяча + резкий треск + взмах ноги | Soccer kicks.wav — padpad<br>VCSL, Claps — Versilian Studios<br>RPG Audio (cloth2.ogg) — Kenney | https://freesound.org/people/padpad/sounds/515908/<br>https://github.com/sgossner/VCSL<br>https://kenney.nl/assets/rpg-audio |
-| `shot4.mp3` | удар: низ мяча + резкий треск + взмах ноги | Soccer kicks.wav — padpad<br>VCSL, Claps — Versilian Studios<br>RPG Audio (cloth2.ogg) — Kenney | https://freesound.org/people/padpad/sounds/515908/<br>https://github.com/sgossner/VCSL<br>https://kenney.nl/assets/rpg-audio |
-| `shot5.mp3` | удар: низ мяча + резкий треск + взмах ноги | Soccer kicks.wav — padpad<br>VCSL, Claps — Versilian Studios<br>RPG Audio (cloth2.ogg) — Kenney | https://freesound.org/people/padpad/sounds/515908/<br>https://github.com/sgossner/VCSL<br>https://kenney.nl/assets/rpg-audio |
-| `shot6.mp3` | удар: низ мяча + резкий треск + взмах ноги | Soccer kicks.wav — padpad<br>VCSL, Claps — Versilian Studios<br>RPG Audio (cloth2.ogg) — Kenney | https://freesound.org/people/padpad/sounds/515908/<br>https://github.com/sgossner/VCSL<br>https://kenney.nl/assets/rpg-audio |
-| `pass1.mp3` | передача: низ мяча + плоский шлепок | Soccer kicks.wav — padpad<br>Glove Catch 1 FF014.aif — martinimeniscus | https://freesound.org/people/padpad/sounds/515908/<br>https://freesound.org/people/martinimeniscus/sounds/164499/ |
-| `pass2.mp3` | передача: низ мяча + плоский шлепок | Soccer kicks.wav — padpad<br>Glove Catch 1 FF014.aif — martinimeniscus | https://freesound.org/people/padpad/sounds/515908/<br>https://freesound.org/people/martinimeniscus/sounds/164499/ |
-| `pass3.mp3` | передача: низ мяча + плоский шлепок | Soccer kicks.wav — padpad<br>Glove Catch 1 FF014.aif — martinimeniscus | https://freesound.org/people/padpad/sounds/515908/<br>https://freesound.org/people/martinimeniscus/sounds/164499/ |
-| `pass4.mp3` | передача: низ мяча + плоский шлепок | Soccer kicks.wav — padpad<br>Glove Catch 1 FF014.aif — martinimeniscus | https://freesound.org/people/padpad/sounds/515908/<br>https://freesound.org/people/martinimeniscus/sounds/164499/ |
-| `pass5.mp3` | передача: низ мяча + плоский шлепок | Soccer kicks.wav — padpad<br>Glove Catch 1 FF014.aif — martinimeniscus | https://freesound.org/people/padpad/sounds/515908/<br>https://freesound.org/people/martinimeniscus/sounds/164499/ |
-| `pass6.mp3` | передача: низ мяча + плоский шлепок | Soccer kicks.wav — padpad<br>Glove Catch 1 FF014.aif — martinimeniscus | https://freesound.org/people/padpad/sounds/515908/<br>https://freesound.org/people/martinimeniscus/sounds/164499/ |
-| `touch1.mp3` | касание при ведении: мягкий короткий тычок | Soccer kicks.wav — padpad<br>soccer ball bouncing on the ground OWI.wav — 1skyland | https://freesound.org/people/padpad/sounds/515908/<br>https://freesound.org/people/1skyland/sounds/543179/ |
-| `touch2.mp3` | касание при ведении: мягкий короткий тычок | Soccer kicks.wav — padpad<br>soccer ball bouncing on the ground OWI.wav — 1skyland | https://freesound.org/people/padpad/sounds/515908/<br>https://freesound.org/people/1skyland/sounds/543179/ |
-| `touch3.mp3` | касание при ведении: мягкий короткий тычок | Soccer kicks.wav — padpad<br>soccer ball bouncing on the ground OWI.wav — 1skyland | https://freesound.org/people/padpad/sounds/515908/<br>https://freesound.org/people/1skyland/sounds/543179/ |
-| `touch4.mp3` | касание при ведении: мягкий короткий тычок | Soccer kicks.wav — padpad<br>soccer ball bouncing on the ground OWI.wav — 1skyland | https://freesound.org/people/padpad/sounds/515908/<br>https://freesound.org/people/1skyland/sounds/543179/ |
-| `touch5.mp3` | касание при ведении: мягкий короткий тычок | Soccer kicks.wav — padpad<br>soccer ball bouncing on the ground OWI.wav — 1skyland | https://freesound.org/people/padpad/sounds/515908/<br>https://freesound.org/people/1skyland/sounds/543179/ |
-| `touch6.mp3` | касание при ведении: мягкий короткий тычок | Soccer kicks.wav — padpad<br>soccer ball bouncing on the ground OWI.wav — 1skyland | https://freesound.org/people/padpad/sounds/515908/<br>https://freesound.org/people/1skyland/sounds/543179/ |
-| `chip1.mp3` | «парашют»: чирк носка под мяч + низ | Soccer ball kick — Luisa_Sanchez<br>Shoe skids — shatterstars<br>Glove Catch 1 FF014.aif — martinimeniscus | https://freesound.org/people/Luisa_Sanchez/sounds/813402/<br>https://freesound.org/people/shatterstars/sounds/492071/<br>https://freesound.org/people/martinimeniscus/sounds/164499/ |
-| `chip2.mp3` | «парашют»: чирк носка под мяч + низ | Soccer kicks.wav — padpad<br>Shoe skids — shatterstars<br>Glove Catch 1 FF014.aif — martinimeniscus | https://freesound.org/people/padpad/sounds/515908/<br>https://freesound.org/people/shatterstars/sounds/492071/<br>https://freesound.org/people/martinimeniscus/sounds/164499/ |
-| `chip3.mp3` | «парашют»: чирк носка под мяч + низ | Soccer kicks.wav — padpad<br>Shoe skids — shatterstars<br>Glove Catch 1 FF014.aif — martinimeniscus | https://freesound.org/people/padpad/sounds/515908/<br>https://freesound.org/people/shatterstars/sounds/492071/<br>https://freesound.org/people/martinimeniscus/sounds/164499/ |
-| `chip4.mp3` | «парашют»: чирк носка под мяч + низ | Soccer ball kick — Luisa_Sanchez<br>Shoe skids — shatterstars<br>Glove Catch 1 FF014.aif — martinimeniscus | https://freesound.org/people/Luisa_Sanchez/sounds/813402/<br>https://freesound.org/people/shatterstars/sounds/492071/<br>https://freesound.org/people/martinimeniscus/sounds/164499/ |
+| `shot1.mp3` | удар: низкий толчок мяча + щелчок кожи | Soccer kicks.wav — padpad | https://freesound.org/people/padpad/sounds/515908/ |
+| `shot2.mp3` | удар: низкий толчок мяча + щелчок кожи | Soccer kicks.wav — padpad | https://freesound.org/people/padpad/sounds/515908/ |
+| `shot3.mp3` | удар: низкий толчок мяча + щелчок кожи | Soccer kicks.wav — padpad | https://freesound.org/people/padpad/sounds/515908/ |
+| `shot4.mp3` | удар: низкий толчок мяча + щелчок кожи | Soccer Ball Kick — bittermelonheart | https://freesound.org/people/bittermelonheart/sounds/555042/ |
+| `shot5.mp3` | удар: низкий толчок мяча + щелчок кожи | Soccer kicks.wav — padpad | https://freesound.org/people/padpad/sounds/515908/ |
+| `shot6.mp3` | удар: низкий толчок мяча + щелчок кожи | Soccer kicks.wav — padpad | https://freesound.org/people/padpad/sounds/515908/ |
+| `shot7.mp3` | удар: низкий толчок мяча + щелчок кожи | Soccer Kick.wav — musita182 | https://freesound.org/people/musita182/sounds/261267/ |
+| `shot8.mp3` | удар: низкий толчок мяча + щелчок кожи | Soccer kicks.wav — padpad | https://freesound.org/people/padpad/sounds/515908/ |
+| `pass1.mp3` | передача: плотный шлепок стопы по мячу | SoccerBallKick — purchasing102 | https://freesound.org/people/purchasing102/sounds/521825/ |
+| `pass2.mp3` | передача: плотный шлепок стопы по мячу | Soccer kicks.wav — padpad | https://freesound.org/people/padpad/sounds/515908/ |
+| `pass3.mp3` | передача: плотный шлепок стопы по мячу | SoccerBallKick — purchasing102 | https://freesound.org/people/purchasing102/sounds/521825/ |
+| `pass4.mp3` | передача: плотный шлепок стопы по мячу | Soccer kicks.wav — padpad | https://freesound.org/people/padpad/sounds/515908/ |
+| `pass5.mp3` | передача: плотный шлепок стопы по мячу | Soccer Kick.wav — musita182 | https://freesound.org/people/musita182/sounds/261267/ |
+| `pass6.mp3` | передача: плотный шлепок стопы по мячу | Soccer kicks.wav — padpad | https://freesound.org/people/padpad/sounds/515908/ |
+| `pass7.mp3` | передача: плотный шлепок стопы по мячу | Soccer kicks.wav — padpad | https://freesound.org/people/padpad/sounds/515908/ |
+| `pass8.mp3` | передача: плотный шлепок стопы по мячу | Soccer kicks.wav — padpad | https://freesound.org/people/padpad/sounds/515908/ |
+| `touch1.mp3` | касание при ведении: мягкий короткий тычок | Soccer kicks.wav — padpad | https://freesound.org/people/padpad/sounds/515908/ |
+| `touch2.mp3` | касание при ведении: мягкий короткий тычок | SoccerBallKick — purchasing102 | https://freesound.org/people/purchasing102/sounds/521825/ |
+| `touch3.mp3` | касание при ведении: мягкий короткий тычок | Soccer kicks.wav — padpad | https://freesound.org/people/padpad/sounds/515908/ |
+| `touch4.mp3` | касание при ведении: мягкий короткий тычок | soccer ball bouncing on the ground OWI.wav — 1skyland | https://freesound.org/people/1skyland/sounds/543179/ |
+| `touch5.mp3` | касание при ведении: мягкий короткий тычок | Soccer kicks.wav — padpad | https://freesound.org/people/padpad/sounds/515908/ |
+| `touch6.mp3` | касание при ведении: мягкий короткий тычок | Soccer Kick.wav — musita182 | https://freesound.org/people/musita182/sounds/261267/ |
+| `touch7.mp3` | касание при ведении: мягкий короткий тычок | Soccer kicks.wav — padpad | https://freesound.org/people/padpad/sounds/515908/ |
+| `touch8.mp3` | касание при ведении: мягкий короткий тычок | Soccer kicks.wav — padpad | https://freesound.org/people/padpad/sounds/515908/ |
+| `touch9.mp3` | касание при ведении: мягкий короткий тычок | Soccer ball kick — Luisa_Sanchez | https://freesound.org/people/Luisa_Sanchez/sounds/813402/ |
+| `touch10.mp3` | касание при ведении: мягкий короткий тычок | soccer ball bouncing on the ground OWI.wav — 1skyland | https://freesound.org/people/1skyland/sounds/543179/ |
+| `touch11.mp3` | касание при ведении: мягкий короткий тычок | Soccer kicks.wav — padpad | https://freesound.org/people/padpad/sounds/515908/ |
+| `touch12.mp3` | касание при ведении: мягкий короткий тычок | Soccer Ball Kick — bittermelonheart | https://freesound.org/people/bittermelonheart/sounds/555042/ |
+| `chip1.mp3` | «парашют»: чирк носка под мяч + низ | Soccer ball kick — Luisa_Sanchez<br>Shoe skids — shatterstars | https://freesound.org/people/Luisa_Sanchez/sounds/813402/<br>https://freesound.org/people/shatterstars/sounds/492071/ |
+| `chip2.mp3` | «парашют»: чирк носка под мяч + низ | Soccer kicks.wav — padpad<br>Shoe skids — shatterstars | https://freesound.org/people/padpad/sounds/515908/<br>https://freesound.org/people/shatterstars/sounds/492071/ |
+| `chip3.mp3` | «парашют»: чирк носка под мяч + низ | Soccer kicks.wav — padpad<br>Shoe skids — shatterstars | https://freesound.org/people/padpad/sounds/515908/<br>https://freesound.org/people/shatterstars/sounds/492071/ |
+| `chip4.mp3` | «парашют»: чирк носка под мяч + низ | Soccer kicks.wav — padpad<br>Shoe skids — shatterstars | https://freesound.org/people/padpad/sounds/515908/<br>https://freesound.org/people/shatterstars/sounds/492071/ |
 | `sole1.mp3` | мяч под подошвой: короткий шорох | Shoe skids — shatterstars | https://freesound.org/people/shatterstars/sounds/492071/ |
 | `sole2.mp3` | мяч под подошвой: короткий шорох | Shoe skids — shatterstars | https://freesound.org/people/shatterstars/sounds/492071/ |
 | `sole3.mp3` | мяч под подошвой: короткий шорох | Shoe skids — shatterstars | https://freesound.org/people/shatterstars/sounds/492071/ |
@@ -201,12 +214,12 @@ Inter — SIL Open Font License, переменный файл 5.2.5 (кирил
 | `bounce2.mp3` | отскок футбольного мяча от твёрдой площадки | soccer ball bouncing on the ground OWI.wav — 1skyland<br>footstep_concrete_walking_running_scuff_clean_concrete_dry_hard-001.wav — EricsSoundschmiede | https://freesound.org/people/1skyland/sounds/543179/<br>https://freesound.org/people/EricsSoundschmiede/sounds/476697/ |
 | `bounce3.mp3` | отскок футбольного мяча от твёрдой площадки | soccer ball bouncing on the ground OWI.wav — 1skyland<br>footstep_concrete_walking_running_scuff_clean_concrete_dry_hard-001.wav — EricsSoundschmiede | https://freesound.org/people/1skyland/sounds/543179/<br>https://freesound.org/people/EricsSoundschmiede/sounds/476697/ |
 | `bounce4.mp3` | отскок футбольного мяча от твёрдой площадки | soccer ball bouncing on the ground OWI.wav — 1skyland<br>footstep_concrete_walking_running_scuff_clean_concrete_dry_hard-001.wav — EricsSoundschmiede | https://freesound.org/people/1skyland/sounds/543179/<br>https://freesound.org/people/EricsSoundschmiede/sounds/476697/ |
-| `bounce5.mp3` | отскок футбольного мяча от твёрдой площадки | soccer ball bouncing on the ground OWI.wav — 1skyland<br>footstep_concrete_walking_running_scuff_clean_concrete_dry_hard-001.wav — EricsSoundschmiede | https://freesound.org/people/1skyland/sounds/543179/<br>https://freesound.org/people/EricsSoundschmiede/sounds/476697/ |
-| `bounce6.mp3` | отскок футбольного мяча от твёрдой площадки | soccer ball bouncing on the ground OWI.wav — 1skyland<br>footstep_concrete_walking_running_scuff_clean_concrete_dry_hard-001.wav — EricsSoundschmiede | https://freesound.org/people/1skyland/sounds/543179/<br>https://freesound.org/people/EricsSoundschmiede/sounds/476697/ |
-| `board1.mp3` | мяч в стену/борт + удар по камню | kicking a ball against a wall OWI.wav — 1skyland<br>Footsteps_Mountain_Boots_Rock_Jump_Sequence_Mono.wav — Nox_Sound | https://freesound.org/people/1skyland/sounds/543167/<br>https://freesound.org/people/Nox_Sound/sounds/558477/ |
-| `board2.mp3` | мяч в стену/борт + удар по камню | kicking a ball against a wall OWI.wav — 1skyland<br>Footsteps_Mountain_Boots_Rock_Jump_Sequence_Mono.wav — Nox_Sound | https://freesound.org/people/1skyland/sounds/543167/<br>https://freesound.org/people/Nox_Sound/sounds/558477/ |
-| `board3.mp3` | мяч в стену/борт + удар по камню | kicking a ball against a wall OWI.wav — 1skyland<br>Footsteps_Mountain_Boots_Rock_Jump_Sequence_Mono.wav — Nox_Sound | https://freesound.org/people/1skyland/sounds/543167/<br>https://freesound.org/people/Nox_Sound/sounds/558477/ |
-| `board4.mp3` | мяч в стену/борт + удар по камню | kicking a ball against a wall OWI.wav — 1skyland<br>Footsteps_Mountain_Boots_Rock_Jump_Sequence_Mono.wav — Nox_Sound | https://freesound.org/people/1skyland/sounds/543167/<br>https://freesound.org/people/Nox_Sound/sounds/558477/ |
+| `bounce5.mp3` | отскок мяча от твёрдой площадки | Soccer kicks.wav — padpad<br>footstep_concrete_walking_running_scuff_clean_concrete_dry_hard-001.wav — EricsSoundschmiede | https://freesound.org/people/padpad/sounds/515908/<br>https://freesound.org/people/EricsSoundschmiede/sounds/476697/ |
+| `bounce6.mp3` | отскок мяча от твёрдой площадки | Soccer kicks.wav — padpad<br>footstep_concrete_walking_running_scuff_clean_concrete_dry_hard-001.wav — EricsSoundschmiede | https://freesound.org/people/padpad/sounds/515908/<br>https://freesound.org/people/EricsSoundschmiede/sounds/476697/ |
+| `board1.mp3` | мяч в борт: бетон, камень и отзвук сетки над ним | kicking a ball against a wall OWI.wav — 1skyland<br>Footsteps_Mountain_Boots_Rock_Jump_Sequence_Mono.wav — Nox_Sound<br>Chain Link Fence - Impacts.wav — MWsfx | https://freesound.org/people/1skyland/sounds/543167/<br>https://freesound.org/people/Nox_Sound/sounds/558477/<br>https://freesound.org/people/MWsfx/sounds/575388/ |
+| `board2.mp3` | мяч в борт: бетон, камень и отзвук сетки над ним | kicking a ball against a wall OWI.wav — 1skyland<br>Footsteps_Mountain_Boots_Rock_Jump_Sequence_Mono.wav — Nox_Sound<br>Chain Link Fence - Impacts.wav — MWsfx | https://freesound.org/people/1skyland/sounds/543167/<br>https://freesound.org/people/Nox_Sound/sounds/558477/<br>https://freesound.org/people/MWsfx/sounds/575388/ |
+| `board3.mp3` | мяч в борт: бетон, камень и отзвук сетки над ним | kicking a ball against a wall OWI.wav — 1skyland<br>Footsteps_Mountain_Boots_Rock_Jump_Sequence_Mono.wav — Nox_Sound<br>Chain Link Fence - Impacts.wav — MWsfx | https://freesound.org/people/1skyland/sounds/543167/<br>https://freesound.org/people/Nox_Sound/sounds/558477/<br>https://freesound.org/people/MWsfx/sounds/575388/ |
+| `board4.mp3` | мяч в борт: бетон, камень и отзвук сетки над ним | kicking a ball against a wall OWI.wav — 1skyland<br>Footsteps_Mountain_Boots_Rock_Jump_Sequence_Mono.wav — Nox_Sound<br>Fence Rattle 1 Front.wav — Starvolt | https://freesound.org/people/1skyland/sounds/543167/<br>https://freesound.org/people/Nox_Sound/sounds/558477/<br>https://freesound.org/people/Starvolt/sounds/189220/ |
 | `fence1.mp3` | сетка-рабица: удары по настоящей сетке + мяч | Fence Rattle 1 Front.wav — Starvolt<br>Chain Link Fence - Impacts.wav — MWsfx<br>Soccer kicks.wav — padpad | https://freesound.org/people/Starvolt/sounds/189220/<br>https://freesound.org/people/MWsfx/sounds/575388/<br>https://freesound.org/people/padpad/sounds/515908/ |
 | `fence2.mp3` | сетка-рабица: удары по настоящей сетке + мяч | Fence Rattle 1 Front.wav — Starvolt<br>Chain Link Fence - Impacts.wav — MWsfx<br>Soccer kicks.wav — padpad | https://freesound.org/people/Starvolt/sounds/189220/<br>https://freesound.org/people/MWsfx/sounds/575388/<br>https://freesound.org/people/padpad/sounds/515908/ |
 | `fence3.mp3` | сетка-рабица: удары по настоящей сетке + мяч | Chain Link Fence - Impacts.wav — MWsfx<br>Fence rattling — Kp69606<br>Soccer kicks.wav — padpad | https://freesound.org/people/MWsfx/sounds/575388/<br>https://freesound.org/people/Kp69606/sounds/448919/<br>https://freesound.org/people/padpad/sounds/515908/ |
@@ -269,9 +282,10 @@ Inter — SIL Open Font License, переменный файл 5.2.5 (кирил
 | `fall2.mp3` | падение на твёрдое + ткань | Body fall.wav — DylanTheFish<br>RPG Audio (cloth1.ogg) — Kenney | https://freesound.org/people/DylanTheFish/sounds/417994/<br>https://kenney.nl/assets/rpg-audio |
 | `fall3.mp3` | падение на твёрдое + ткань | Body falling to floor.wav — jmdh<br>RPG Audio (cloth3.ogg) — Kenney | https://freesound.org/people/jmdh/sounds/181177/<br>https://kenney.nl/assets/rpg-audio |
 | `fall4.mp3` | падение на твёрдое + ткань | Body falling — NeoSpica<br>RPG Audio (cloth2.ogg) — Kenney | https://freesound.org/people/NeoSpica/sounds/504617/<br>https://kenney.nl/assets/rpg-audio |
-| `glove1.mp3` | мяч в перчатки: хлопок перчатки + мяч | Glove Catch 1 FF014.aif — martinimeniscus<br>soccer ball bouncing on the ground OWI.wav — 1skyland | https://freesound.org/people/martinimeniscus/sounds/164499/<br>https://freesound.org/people/1skyland/sounds/543179/ |
-| `glove2.mp3` | то же | Glove Catch 1 FF014.aif — martinimeniscus<br>soccer ball bouncing on the ground OWI.wav — 1skyland | https://freesound.org/people/martinimeniscus/sounds/164499/<br>https://freesound.org/people/1skyland/sounds/543179/ |
-| `glove3.mp3` | то же | catching a baseball glove — Luisa_Sanchez<br>Glove Catch 1 FF014.aif — martinimeniscus<br>soccer ball bouncing on the ground OWI.wav — 1skyland | https://freesound.org/people/Luisa_Sanchez/sounds/816984/<br>https://freesound.org/people/martinimeniscus/sounds/164499/<br>https://freesound.org/people/1skyland/sounds/543179/ |
+| `glove1.mp3` | мяч в перчатки: мяч + кожа перчатки | Glove Catch 1 FF014.aif — martinimeniscus<br>Soccer kicks.wav — padpad | https://freesound.org/people/martinimeniscus/sounds/164499/<br>https://freesound.org/people/padpad/sounds/515908/ |
+| `glove2.mp3` | мяч в перчатки: мяч + кожа перчатки | catching a baseball glove — Luisa_Sanchez<br>Soccer kicks.wav — padpad | https://freesound.org/people/Luisa_Sanchez/sounds/816984/<br>https://freesound.org/people/padpad/sounds/515908/ |
+| `glove3.mp3` | мяч в перчатки: мяч + кожа перчатки | Glove Catch 1 FF014.aif — martinimeniscus<br>SoccerBallKick — purchasing102 | https://freesound.org/people/martinimeniscus/sounds/164499/<br>https://freesound.org/people/purchasing102/sounds/521825/ |
+| `glove4.mp3` | мяч в перчатки: мяч + кожа перчатки | catching a baseball glove — Luisa_Sanchez<br>Soccer kicks.wav — padpad | https://freesound.org/people/Luisa_Sanchez/sounds/816984/<br>https://freesound.org/people/padpad/sounds/515908/ |
 | `breath1.mp3` | выдох бегущего | Male_Breath_Fast_Loop_Stereo.wav — Nox_Sound | https://freesound.org/people/Nox_Sound/sounds/554907/ |
 | `breath2.mp3` | выдох бегущего | Male_Breath_Fast_Loop_Stereo.wav — Nox_Sound | https://freesound.org/people/Nox_Sound/sounds/554907/ |
 | `breath3.mp3` | выдох бегущего | Male_Breath_Fast_Loop_Stereo.wav — Nox_Sound | https://freesound.org/people/Nox_Sound/sounds/554907/ |
@@ -347,6 +361,12 @@ Inter — SIL Open Font License, переменный файл 5.2.5 (кирил
 | `grumble1.mp3` | житель ворчит без слов | Man Grumbling.wav — KALeigh0218 | https://freesound.org/people/KALeigh0218/sounds/655877/ |
 | `grumble2.mp3` | то же | Comical Grunts And Mumbles.wav — kayasavas87 | https://freesound.org/people/kayasavas87/sounds/70758/ |
 | `grumble3.mp3` | то же | Human_Male_Mumble_Short_1.wav — SilentStrikeZ<br>Comical Grunts And Mumbles.wav — kayasavas87 | https://freesound.org/people/SilentStrikeZ/sounds/389644/<br>https://freesound.org/people/kayasavas87/sounds/70758/ |
+| `talk1.mp3` | разговор у подъезда, женский голос, без слов | Female Gibberish — cloyen | https://freesound.org/people/cloyen/sounds/800349/ |
+| `talk2.mp3` | то же, мужской голос | Man Grumbling.wav — KALeigh0218 | https://freesound.org/people/KALeigh0218/sounds/655877/ |
+| `talk3.mp3` | разговор у подъезда, женский голос, без слов | Female Gibberish — cloyen | https://freesound.org/people/cloyen/sounds/800349/ |
+| `talk4.mp3` | то же, мужской голос | Human_Male_Mumble_Short_1.wav — SilentStrikeZ | https://freesound.org/people/SilentStrikeZ/sounds/389644/ |
+| `talk5.mp3` | разговор у подъезда, женский голос, без слов | Female Gibberish — cloyen | https://freesound.org/people/cloyen/sounds/800349/ |
+| `talk6.mp3` | то же, мужской голос | Man Grumbling.wav — KALeigh0218 | https://freesound.org/people/KALeigh0218/sounds/655877/ |
 | `chirp1.mp3` | машина закрыта с брелока: писк | Car Horn Honk.wav — DeVern | https://freesound.org/people/DeVern/sounds/349922/ |
 | `scoldm1.mp3` | мужчина ругается из окна, без слов | Angry frustrated and disappointed - Male - Various Sounds.wav — khenshom<br>Man Grumbling.wav — KALeigh0218 | https://freesound.org/people/khenshom/sounds/527737/<br>https://freesound.org/people/KALeigh0218/sounds/655877/ |
 | `scoldm2.mp3` | то же | Man Grumbling.wav — KALeigh0218<br>Angry frustrated and disappointed - Male - Various Sounds.wav — khenshom<br>Male Disgusted — kanyonwyvern | https://freesound.org/people/KALeigh0218/sounds/655877/<br>https://freesound.org/people/khenshom/sounds/527737/<br>https://freesound.org/people/kanyonwyvern/sounds/740303/ |
