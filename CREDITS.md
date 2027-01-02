@@ -134,19 +134,12 @@ Inter — SIL Open Font License, переменный файл 5.2.5 (кирил
 `python3 -I tools/audio/check.py public/audio/sfx`, различимость ударов — `tools/audio/measure/kinds.py`. Откуда скачан каждый исходник (зеркала на GitHub) —
 `tools/audio/sources.tsv`.
 
-Как проверена лицензия. Сайт freesound.org из среды сборки закрыт, поэтому сами страницы не открывались;
-уровень проверки у записей разный:
+Как проверена лицензия. 02.01.2027 открыта страница каждой записи с freesound.org из таблицы ниже — у всех 96 стоит
+CC0 1.0 (общественное достояние). Одна запись («Pigeon» — winsx87) с сайта удалена, подтвердить её нельзя, поэтому
+взлёт голубей собран заново из другой.
 
-- **29 записей** — «Creative Commons 0» видна в тексте страницы записи через поисковый индекс freesound.org (с этапа 7 —
-  и удары по мячу [555042](https://freesound.org/people/bittermelonheart/sounds/555042/), [261267](https://freesound.org/people/musita182/sounds/261267/));
-- **1 запись этапа 7** — удары по мячу [521825](https://freesound.org/people/purchasing102/sounds/521825/): CC0 указана в пофайловых списках трёх
-  независимых репозиториев (futsal-kampung, buildr-gaa-hero, football-touchlines), поиском не подтверждена — **перед релизом открыть и проверить**;
-- **10 записей** — CC0 указана в пофайловом списке зеркала, а на странице автора или соседних его записей тоже
-  CC0: [346693](https://freesound.org/people/Adam_N/sounds/346693/), [346695](https://freesound.org/people/Adam_N/sounds/346695/), [558477](https://freesound.org/people/Nox_Sound/sounds/558477/), [164499](https://freesound.org/people/martinimeniscus/sounds/164499/), [554907](https://freesound.org/people/Nox_Sound/sounds/554907/), [818146](https://freesound.org/people/Sadiquecat/sounds/818146/), [345431](https://freesound.org/people/Artmasterrich/sounds/345431/), [324890](https://freesound.org/people/Adam_N/sounds/324890/), [832435](https://freesound.org/people/felix.blume/sounds/832435/), [862006](https://freesound.org/people/Sadiquecat/sounds/862006/);
-- **20 записей** — CC0 указана только в пофайловом списке зеркала (в том числе в данных FSD50K и Space Station 14).
-  **Перед релизом открыть и убедиться, что стоит «Creative Commons 0»:** [515908](https://freesound.org/people/padpad/sounds/515908/), [813402](https://freesound.org/people/Luisa_Sanchez/sounds/813402/), [816989](https://freesound.org/people/Luisa_Sanchez/sounds/816989/), [734237](https://freesound.org/people/yfjesse/sounds/734237/), [369094](https://freesound.org/people/newagesoup/sounds/369094/), [369099](https://freesound.org/people/newagesoup/sounds/369099/), [575388](https://freesound.org/people/MWsfx/sounds/575388/), [189220](https://freesound.org/people/Starvolt/sounds/189220/), [448919](https://freesound.org/people/Kp69606/sounds/448919/), [249923](https://freesound.org/people/launemax/sounds/249923/), [861369](https://freesound.org/people/ChristopherJngs/sounds/861369/), [454623](https://freesound.org/people/EricsSoundschmiede/sounds/454623/), [492071](https://freesound.org/people/shatterstars/sounds/492071/), [816984](https://freesound.org/people/Luisa_Sanchez/sounds/816984/), [476542](https://freesound.org/people/JPBILLINGSLEYJR/sounds/476542/), [557375](https://freesound.org/people/ValentinPetiteau/sounds/557375/), [870650](https://freesound.org/people/CHallSmith/sounds/870650/), [400587](https://freesound.org/people/misjoc/sounds/400587/), [319184](https://freesound.org/people/jjjeahh/sounds/319184/), [378258](https://freesound.org/people/13GPanska_Kubinova_Karolina/sounds/378258/);
-- **9 записей этапа «Звук» обновления 3.0** — CC0 указана в пофайловом списке зеркала silasedel/gta-v2, поиском подтвердить
-  не удалось. **Перед релизом открыть и проверить:** [853588](https://freesound.org/people/Wigglesworth/sounds/853588/), [640562](https://freesound.org/people/richwise/sounds/640562/), [807727](https://freesound.org/people/christos71/sounds/807727/), [635741](https://freesound.org/people/kyles/sounds/635741/), [569613](https://freesound.org/people/wanaki/sounds/569613/), [545015](https://freesound.org/people/Legnalegna55/sounds/545015/), [558842](https://freesound.org/people/DigPro120/sounds/558842/), [221546](https://freesound.org/people/joseppujol/sounds/221546/), [718967](https://freesound.org/people/BaggoNotes/sounds/718967/);
+Остальные источники страницами не подтверждены (сайт opengameart.org из среды сборки закрыт):
+
 - снег (OpenGameArt, qubodup и Corsica_S): «41 snow shoe steps» — CC0 видна на странице через поиск; сухой и влажный снег —
   «Public Domain Dedication or CC0» в файле info.txt рядом с записями; вороны IgnasD — в списке зеркала zuujis-cc0,
   **страницу [Crows singing](https://opengameart.org/content/crows-singing) перед релизом проверить**;
@@ -378,11 +371,28 @@ Inter — SIL Open Font License, переменный файл 5.2.5 (кирил
 | `gaspw1.mp3` | женщина вскрикнула | surprised 'oh!'.wav — Reitanna | https://freesound.org/people/Reitanna/sounds/242677/ |
 | `wail1.mp3` | полицейская машина подъезжает | Whelen Wail.wav — Jefflix | https://freesound.org/people/Jefflix/sounds/157867/ |
 | `whoop1.mp3` | сирена коротко вякнула у площадки | Whelen Yelp.wav — Jefflix | https://freesound.org/people/Jefflix/sounds/157866/ |
-| `flap1.mp3` | голуби взлетели | Pigeon — winsx87 | https://freesound.org/people/winsx87/sounds/152024/ |
+| `flap1.mp3` | голуби взлетели | 121003 Pigeon flock fly away, wing flaps, Toronto.wav — TRP | https://freesound.org/people/TRP/sounds/616623/ |
 | `flap2.mp3` | голубь взлетел | Beating wings of a pigeon — gerardcatala | https://freesound.org/people/gerardcatala/sounds/153277/ |
 | `bikebell1.mp3` | звонок велосипеда: дзинь-дзинь | Bicycle Bell #3 — Joseph Sardin (BigSoundBank) | https://bigsoundbank.com/sound-s0974.html |
 | `bikebell2.mp3` | звонок велосипеда | Rotating Bicycle Bell — AntumDeluge | https://freesound.org/people/AntumDeluge/sounds/188032/ |
 | `yard1.mp3` | отклик внутреннего двора (импульс для реверберации) | IR balloon under-mic - Art exhibit courtyard chimney - (NT5o) — Sadiquecat | https://freesound.org/people/Sadiquecat/sounds/862006/ |
+| `cityos1.mp3` | двор летним вечером: птицы, далёкий город | Russian_Courtyard_Atmos.wav — Ithrul | https://freesound.org/people/Ithrul/sounds/190041/ |
+| `sparrow1.mp3` | воробьи | House sparrow.wav — straget | https://freesound.org/people/straget/sounds/404663/ |
+| `sparrow2.mp3` | то же | House sparrow.wav — straget | https://freesound.org/people/straget/sounds/404663/ |
+| `sparrow3.mp3` | то же | House sparrow.wav — straget | https://freesound.org/people/straget/sounds/404663/ |
+| `swift1.mp3` | стрижи над двором | Isolated Swift Calls — Kinoton | https://freesound.org/people/Kinoton/sounds/478455/ |
+| `swift2.mp3` | то же | Isolated Swift Calls — Kinoton | https://freesound.org/people/Kinoton/sounds/478455/ |
+| `kids1.mp3` | дети играют вдалеке, слов не разобрать | Kids Playing — brunoboselli | https://freesound.org/people/brunoboselli/sounds/469613/ |
+| `kids2.mp3` | то же | Kids Playing — brunoboselli | https://freesound.org/people/brunoboselli/sounds/469613/ |
+| `birch1.mp3` | ветер в берёзах, зелёная листва | wind in birches — bruno.auzet | https://freesound.org/people/bruno.auzet/sounds/548235/ |
+| `birch2.mp3` | то же | wind in birches — bruno.auzet | https://freesound.org/people/bruno.auzet/sounds/548235/ |
+| `clink1.mp3` | звякнула пиала | TeaCup44.wav — ahill86 | https://freesound.org/people/ahill86/sounds/206171/ |
+| `clink2.mp3` | то же | TeaCup44.wav — ahill86 | https://freesound.org/people/ahill86/sounds/206171/ |
+| `clink3.mp3` | то же | TeaCup44.wav — ahill86 | https://freesound.org/people/ahill86/sounds/206171/ |
+| `clink4.mp3` | чайник поставили на стол | Tea pot set down.mp3 — TheHiraHira | https://freesound.org/people/TheHiraHira/sounds/460243/ |
+| `pour1.mp3` | наливают чай | Tea Pouring — mdayalan | https://freesound.org/people/mdayalan/sounds/240125/ |
+| `porch1.mp3` | хлопнула дверь подъезда | door metal apartment building entrance — kyles | https://freesound.org/people/kyles/sounds/453962/ |
+| `porch2.mp3` | то же | door metal apartment building entrance — kyles | https://freesound.org/people/kyles/sounds/453962/ |
 <!-- sfx:end -->
 
 - `public/poster.webp` — картинка на время загрузки: кадр самой игры (`scripts/shoot-poster.cjs`), чужих материалов в ней нет.
@@ -390,5 +400,12 @@ Inter — SIL Open Font License, переменный файл 5.2.5 (кирил
 - `public/audio/music/menu.mp3` — музыка главного меню «Courtyard Kick»: трек владельца игры, сделан в Suno; нарезка в круг — `tools/audio/music.py`.
 - `public/audio/music/moscow.mp3` — музыка матча в московских дворах «Московский двор»: трек владельца игры, сделан в Suno; сложен в круг и приглушён — `tools/audio/music.py`.
 - `public/audio/music/car.mp3`, `car2.mp3`, `car3.mp3` — песни из машины во дворе Москвы: присланы владельцем игры; отрывки собраны `tools/audio/music.py`.
+- `public/audio/music/oskemen.mp3` — песня из машины дяди Марата в Пожарском дворе: прислана владельцем игры 02.01.2027; сложена в круг `tools/audio/music.py`. Заменить песню — положить другой файл под тем же именем.
 - `public/audio/music/motor.mp3` — мотор этой машины: запись владельца игры, подготовлена `tools/audio/motor.py` (сам ролик в репозиторий не кладём).
 - `public/models/world/limo.glb` — кузов этой машины: построен своим скриптом `tools/world/limo.py`, чужих моделей и товарных знаков в нём нет.
+- «Пожарский двор» (Өскемен), `public/tex/oskemen/`: трава, пучки, карта газона, борта, надписи и узор нарисованы своими скриптами (`tools/world/oskemen/`). Грязь — brown_mud_03, трещины краски на бортах — peeling_painted_wall: Poly Haven (polyhaven.com), CC0. Буквы — шрифт Rubik (The Rubik Project Authors, лицензия OFL 1.1); сам шрифт в игру не входит.
+- `public/hdri/oskemen*.webp` — облака: Table Mountain 2 (Pure Sky), https://polyhaven.com/a/table_mountain_2_puresky, Poly Haven, CC0; цвет заката, сопки и туман построены заново (`tools/world/oskemen/sky.py`).
+- `public/models/world/oskemen.glb` и `public/tex/oskemen/{lm,ground,court_light,leaves,grass,paving}.webp` — дома, деревья, машины, площадка и запечённый свет Пожарского двора: построены и нарисованы своими скриптами (`tools/world/oskemen/`), по фотографиям владельца двор только сверялся. Марок и настоящих номеров нет.
+- `public/tex/oskemen/flag.webp` — флаг Казахстана: контуры — `tools/world/oskemen/flag.svg` из пакета svg-country-flags 1.2.10, https://github.com/hampusborgos/country-flags, общественное достояние; картинку рисует `tools/world/oskemen/textures.py`.
+- Жители Пожарского двора — `public/models/yardfolk/`: пять вымышленных людей и карты их одежды собраны своими скриптами (`tools/humans/scripts/yardfolk.py`) из MakeHuman, всё CC0: базовая сетка и морфы, кожа `old/middleage/young_asian_male`, `old_asian_female`, выкройки `male_casualsuit01/05/06` и `female_elegantsuit01` (только сетка и рельеф; рисунков и логотипов нет) — тот же набор `legacy-mh_system_CC0.zip`, что у футболистов. Кепки, платок, капюшон, юбка, обувь, клетка и цветы на ткани сделаны скриптами.
+- `public/anim/oskemen.json` — движения жителей: записи 10_03 (замах), 13_39, 14_24, 18_12, 20_11, 22_18, 79_41, 80_31 базы CMU Graphics Lab (условия — в начале файла), собраны `scripts/motion/yard.ts`. Кисти доведены до стола, рта и борта; в прыжке руки поставлены вручную; финта без мяча в базе нет — он собран из замаха в записи удара и поставленного вручную шага.
