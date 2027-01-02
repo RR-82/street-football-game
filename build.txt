@@ -1,5 +1,5 @@
-assets/index-CUh9xA7G.css
-assets/index-DHkQnEBy.js
+assets/index-CxwOlt7S.css
+assets/index-D7p3mnr3.js
 assets/inter-cyrillic-wght-normal-CMZtQduZ.woff2
 assets/inter-kazakh-wght-normal-B8CvzQoe.woff2
 assets/inter-latin-wght-normal-C2S99t-D.woff2
@@ -7,10 +7,10 @@ assets/moscow-C6FxmDgT.webp
 assets/moscow-winter-BLHPJq6R.webp
 assets/newyork-DQKXreGF.webp
 assets/oskemen-DK6pNpM5.webp
-assets/runner-Lz5LLyko.js
-assets/scene-DV3uJOLa.js
+assets/runner-D5xtRlji.js
+assets/scene-BxpRqcEH.js
 assets/scene-Z4zvUIoe.css
-assets/scenes-DzVRC3T8.js
+assets/scenes-CvR23vHP.js
+assets/speedCheck-BXcj5yNb.js
 assets/speedCheck-DR4vX4wj.css
-assets/speedCheck-HDYdT93-.js
-assets/volumes-m2B9e8Aw.js
+assets/volumes-BHgpii_n.js
